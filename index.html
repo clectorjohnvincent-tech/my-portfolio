@@ -423,6 +423,37 @@
         background-repeat: no-repeat;
         background-attachment: fixed;
       }
+            .project-view-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        align-self: flex-start;
+        margin-top: 18px;
+        padding: 9px 18px;
+        border: 1px solid var(--accent);
+        background: transparent;
+        color: #f5f2eb;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition:
+          background 180ms ease,
+          border-color 180ms ease,
+          color 180ms ease,
+          transform 180ms ease;
+      }
+      .project-view-btn::after {
+        content: "↗";
+        font-size: 1.05em;
+      }
+      .project-view-btn:hover {
+        background: var(--accent);
+        border-color: #c97114;
+        color: #fffdf8;
+        transform: translateY(-2px);
+      }
     </style>
         <!-- Google Search Console Verification (Palitan ang YOUR_UNIQUE_CODE) -->
  <meta name="google-site-verification" content="An_pUoLhB_rGEoNCP2dWCHLd0yNvDvehj__dK9faWUU" />
@@ -444,7 +475,6 @@
       "nationality": "Filipino"
     }
     </script>
-  </head>
   </head>
   <body>
     <header class="site-header">
@@ -514,8 +544,8 @@
                 strengthen my skills in PHP, HTML, SQL, database design, and web
                 application development.2
               </p>
-              <br />
-              <p>
+               <br />
+                 <p>
                 I believe that combining traditional coding practices with
                 modern AI tools helps me grow as a developer while continuously
                 improving my technical skills.
@@ -571,7 +601,9 @@
                 Currently under development with continuous improvements and
                 additional features.
               </p>
+              
               <p class="project-tools">PHP · HTML · JavaScript · MySQL</p>
+              <a class="project-view-btn" href="#" target="_blank" rel="noopener noreferrer">View Project</a>
             </article>
             <article class="project-card">
               <span class="project-number">02</span>
@@ -585,6 +617,20 @@
               </p>
               <p class="project-tools">Web design · Portfolio</p>
             </article>
+            <article class="project-card">
+              <span class="project-number">03</span>
+              <h3>Lakbay Laya
+PH</h3>
+              <p>
+              Lakbay Laya PH is a tourism-inspired website developed with AI assistance
+               and personal customization using HTML, CSS, and JavaScript. It showcases
+                local destinations in Tiaong, Quezon, including Tikub Lake, Villa Escudero, 
+                and Mountain View Campsite. The website aims to promote local tourism by presenting 
+                scenic attractions, cultural heritage, destination information, photo galleries, and
+                 travel tips through a clean and user-friendly interface.
+              </p>
+              <p class="project-tools">Web design · Tourism-inspired website</p>
+              <a class="project-view-btn" href="#" target="_blank" rel="noopener noreferrer">View Project</a>
           </div>
         </div>
       </section>
